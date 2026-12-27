@@ -1,0 +1,18 @@
+name = "QR02"
+version = "0.1.0"
+defaultTargets = ["QR02"]
+allowNonModules = true
+
+[leanOptions]
+autoImplicit = false
+maxHeartbeats = 400000
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0"
+
+[[lean_lib]]
+name = "QR02"
+roots = ["QR02Main"]
+globs = ["BackThree", "Grid", "QR01", "QR01Audit", "QR01Bent", "QR01Borrow", "QR01Bound", "QR01Closed", "QR01Compare", "QR01Controls", "QR01Edge", "QR01Endless", "QR01Exist", "QR01Falling", "QR01Flat", "QR01Four", "QR01Game", "QR01Guarantee", "QR01Limit", "QR01Linear", "QR01Main", "QR01Natural", "QR01Nearby", "QR01Patterns", "QR01Pivot", "QR01Power", "QR01Primitive", "QR01Reply", "QR01Rising", "QR01Robust", "QR01Split", "QR01Stable", "QR01TypeOne", "QR01War", "QR01Wave", "QR01World", "QR02AllOwnership", "QR02AllOwnershipFixed", "QR02Audit", "QR02Bridge", "QR02Cells", "QR02CellsSharp", "QR02CellsWords", "QR02Comprehensive", "QR02Endless", "QR02Endpoints", "QR02Exist", "QR02ExistClosed", "QR02ExistCore", "QR02ExistCounter", "QR02ExistEdge", "QR02ExistExamples", "QR02ExistJump", "QR02ExistMirror", "QR02ExistShape", "QR02Finer", "QR02Fixed", "QR02FixedExample", "QR02FixedLines", "QR02FixedSimple", "QR02Formula", "QR02Front", "QR02Guarantee", "QR02Islands", "QR02IslandsCount", "QR02IslandsInfinite", "QR02IslandsLeft", "QR02IslandsMarket", "QR02IslandsSharp", "QR02Main", "QR02Oil", "QR02OilAccounts", "QR02OilExample", "QR02OilFiscal", "QR02OilGame", "QR02OilPermit", "QR02OilPriority", "QR02OilShares", "QR02OilSlope", "QR02Ownership", "QR02Partial", "QR02PermitExample", "QR02Persist", "QR02Physical", "QR02Proportional", "QR02Regression", "QR02Rule", "QR02Spec", "QR02SwitchActive", "QR02SwitchBase", "QR02SwitchCore", "QR02SwitchExamples", "QR02SwitchFree", "QR02SwitchNoDebt", "QR02SwitchRise", "QR02SwitchSharp", "QR02SwitchSlope", "QR02SwitchSmooth", "QR02SwitchTransfer", "QR02SwitchWeak", "QR02SwitchZero", "QR02Ties", "QR02World", "QReview", "Tangency"]
